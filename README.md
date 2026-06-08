@@ -166,10 +166,7 @@ visualize_3d_risk()  ─────────────────► visu
 
 | Name | Institution |
 |---|---|
-| Keerthana Nellyeri | Amrita Vishwa Vidyapeetham, School of Computing, Kollam |
-| Reshmitha KR | Amrita Vishwa Vidyapeetham, School of Computing, Kollam |
-| Swetha Rajesh | Amrita Vishwa Vidyapeetham, School of Computing, Kollam |
-| SanzTech | Amrita Vishwa Vidyapeetham, School of Computing, Kollam |
+| Sandhiya Kennedy | Amrita Vishwa Vidyapeetham, School of Computing, Kollam |
 
 ---
 
